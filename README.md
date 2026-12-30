@@ -10,6 +10,7 @@
 | [0042-trapping-rain-water](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0042-trapping-rain-water/) | Hard |
 | [0088-merge-sorted-array](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0125-valid-palindrome/) | Easy |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -42,11 +43,13 @@
 | [1572-matrix-diagonal-sum](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0011-container-with-most-water/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -80,6 +83,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0853-car-fleet](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0853-car-fleet/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/1096-brace-expansion-ii/) | Hard |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -101,6 +105,7 @@
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0162-find-peak-element](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0162-find-peak-element/) | Medium |
+| [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 ## Shell
 | Problem Name | Difficulty |
 | ------- | ------- |
