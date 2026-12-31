@@ -154,6 +154,7 @@
 | [0182-duplicate-emails](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0182-duplicate-emails/) | Easy |
 | [0185-department-top-three-salaries](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0196-delete-duplicate-emails](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0196-delete-duplicate-emails/) | Easy |
+| [1757-recyclable-and-low-fat-products](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
