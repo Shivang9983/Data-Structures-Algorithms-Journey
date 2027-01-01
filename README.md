@@ -15,6 +15,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0006-zigzag-conversion](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0006-zigzag-conversion/) | Medium |
+| [0044-wildcard-matching](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0044-wildcard-matching/) | Hard |
 | [0125-valid-palindrome](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0125-valid-palindrome/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
@@ -48,6 +49,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0011-container-with-most-water/) | Medium |
+| [0044-wildcard-matching](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0044-wildcard-matching/) | Hard |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 ## Linked List
@@ -59,6 +61,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0002-add-two-numbers/) | Medium |
+| [0044-wildcard-matching](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0044-wildcard-matching/) | Hard |
 | [0206-reverse-linked-list](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0206-reverse-linked-list/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -123,6 +126,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0042-trapping-rain-water/) | Hard |
+| [0044-wildcard-matching](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0044-wildcard-matching/) | Hard |
 | [0070-climbing-stairs](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0070-climbing-stairs/) | Easy |
 | [0120-triangle](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0120-triangle/) | Medium |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Shivang9983/Data-Structures-Algorithms-Journey/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
